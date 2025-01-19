@@ -71,7 +71,7 @@
 
 ---
 
-### **2. Laboratory Activities**
+### **2. Non Graded Laboratory Activities**
 
 #### **Activity 1: Analyze Space Complexity**
 - **Objective**: Calculate the space complexity of given algorithms.
@@ -123,6 +123,3 @@
 - Why is space complexity critical in memory-constrained environments?
 - How does analyzing space complexity help in selecting the appropriate data structure for a problem?
 
----
-
-This structure ensures both theoretical understanding and hands-on practice to reinforce learning. Would you like additional details or variations?
