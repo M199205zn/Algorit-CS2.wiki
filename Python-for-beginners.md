@@ -404,4 +404,3 @@ Eclipse + PyDev | Enterprise developers | Robust for large projects | Resource-h
 <li><strong>Web Development</strong>: Choose <strong>PyCharm</strong> or <strong>VS Code</strong> with Django/Flask extensions.</li>
 <li><strong>Enterprise Development</strong>: Opt for <strong>Visual Studio</strong> or <strong>Eclipse with PyDev</strong>.</li>
 </ul>
-<p>Would you like guidance on setting up or configuring any of these IDEs for Python?</p></body></html>
