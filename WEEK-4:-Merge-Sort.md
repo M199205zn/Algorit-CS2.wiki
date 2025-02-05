@@ -37,7 +37,7 @@ Here’s a step-by-step breakdown of the Merge Sort algorithm:
 ---
 
 ### **Python Implementation**
-Here’s the complete Python implementation of Merge Sort:
+
 
 ```python
 def merge_sort(arr):
