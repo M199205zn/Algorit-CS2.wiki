@@ -63,7 +63,6 @@
 <li>Understanding this problem helps in tackling <strong>complex scheduling and resource allocation</strong> tasks efficiently.</li>
 </ol>
 <hr>
-Certainly! Here are some **examples of games** where the **Job Sequencing with Deadlines** concept (or similar scheduling strategies) can be applied or observed:  
 
 ---
 
