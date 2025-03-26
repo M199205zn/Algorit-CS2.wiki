@@ -8,6 +8,9 @@ A **Minimum Cost Spanning Tree (MCST)** is a subset of edges in a weighted graph
 ### **Prim’s Algorithm**  
 Prim’s algorithm is a **greedy algorithm** used to find the **Minimum Cost Spanning Tree (MCST)** of a **connected, weighted, and undirected graph**. It starts with a single vertex and iteratively adds the smallest edge that expands the tree, ensuring no cycles.
 
+![image](https://github.com/user-attachments/assets/63536088-4996-4df7-8d84-b87c1a024ef2)
+
+
 #### **Steps of Prim’s Algorithm**  
 1. **Initialize**  
    - Pick an arbitrary vertex as the starting point.
