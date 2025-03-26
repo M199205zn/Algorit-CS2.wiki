@@ -202,3 +202,7 @@ The **Single Source Shortest Path Problem** finds the shortest path from a singl
 - **Navigation-Based Games (e.g., Open-world games like GTA or Assassin’s Creed)** – Used in NPC movement and path planning.
 - **Puzzle Games (e.g., Hexcells, Flow Free)** – Often use shortest-path techniques to solve puzzles efficiently.
 
+LINK:
+
+Kruskal https://www.youtube.com/watch?v=ivcbaIhrcsE
+Prims https://www.youtube.com/watch?v=Uj47dxYPow8
