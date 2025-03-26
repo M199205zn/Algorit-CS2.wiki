@@ -69,6 +69,9 @@ Now, all vertices are included, and the MST is complete with a **total cost of 2
 
 2. **Kruskal’s Algorithm** – Greedy algorithm that sorts all edges by weight and keeps adding the smallest edge that does not form a cycle until all nodes are connected.
 
+![image](https://github.com/user-attachments/assets/8ebbb8f1-18a0-4e0a-97ad-74dca9a5e716)
+
+
 <html><head></head><body><h3><strong>Kruskal’s Algorithm</strong></h3>
 <p>Kruskal’s algorithm is a <strong>greedy algorithm</strong> used to find the <strong>Minimum Cost Spanning Tree (MCST)</strong> of a <strong>connected, weighted, and undirected graph</strong>. It works by sorting edges in increasing order and adding them one by one while ensuring no cycles are formed.</p>
 <hr>
